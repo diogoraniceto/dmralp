@@ -1,331 +1,213 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17923050788"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
-        gtag('config', 'AW-17923050788');
-    </script>
-    <!-- Event snippet for Contato conversion page -->
-    <script>
-        function gtag_report_conversion(url) {
-            var callback = function () {
-                if (typeof (url) != 'undefined') {
-                    window.location = url;
-                }
-            };
-            gtag('event', 'conversion', {
-                'send_to': 'AW-17923050788/Y5w0CPuB2vAbEKSasOJC',
-                'value': 1.0,
-                'currency': 'BRL',
-                'event_callback': callback
-            });
-            return false;
-        }
-    </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Transforme seu GestãoClick em uma máquina de vendas automatizada com IA integrada, dashboards estratégicos e e-commerce sincronizado em tempo real.">
-    <title>Consultoria GestãoClick | Venda Mais 24h com IA Integrada</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DMRA Consultoria · Marketing digital e tecnologia</title>
+<meta name="description" content="A DMRA Consultoria gere as redes sociais e os anúncios de pequenas e médias empresas, cria sites e automações com IA e implanta o ERP GestãoClick. As contas são conectadas pela própria marca, pelo login oficial de cada plataforma.">
+<link rel="canonical" href="https://dmraconsultoria.com.br/">
+<meta name="theme-color" content="#F7F5F0">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="DMRA Consultoria">
+<meta property="og:title" content="DMRA Consultoria · Marketing digital e tecnologia">
+<meta property="og:description" content="Gestão de redes sociais e de anúncios, sites, automações com IA e consultoria GestãoClick para pequenas e médias empresas.">
+<meta property="og:url" content="https://dmraconsultoria.com.br/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap">
+<link rel="stylesheet" href="site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "DMRA Consultoria",
+  "url": "https://dmraconsultoria.com.br/",
+  "email": "contato@dmraconsultoria.com.br",
+  "taxID": "50.842.854/0001-93",
+  "description": "Consultoria em marketing digital e tecnologia para pequenas e médias empresas: gestão de redes sociais e de anúncios, sites, automações com IA e consultoria do ERP GestãoClick."
+}
+</script>
 </head>
-
 <body>
-    <!-- SEÇÃO 1: HERO -->
-    <section id="hero" class="hero">
-        <div class="hero-glow"></div>
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title">
-                    Venda 24h<br>
-                    <span class="gradient-text">Sem Contratar Mais Ninguém.</span>
-                </h1>
-                <p class="hero-subtitle">
-                    Transforme seu GestãoClick em uma máquina de vendas automatizada com
-                    <strong>IA integrada</strong>, <strong>dashboards estratégicos</strong> e
-                    <strong>e-commerce sincronizado</strong> em tempo real.
-                </p>
-                <a href="#cta-final" class="btn btn-primary btn-glow">
-                    Fazer Minha Avaliação Gratuita
-                    <svg class="btn-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                        stroke-width="2">
-                        <path d="M5 12h14M12 5l7 7-7 7" />
-                    </svg>
-                </a>
-            </div>
-            <div class="hero-visual">
-                <div class="mockup-container">
-                    <div class="mockup-phone">
-                        <div class="phone-screen">
-                            <div class="chat-header">
-                                <div class="chat-avatar">🤖</div>
-                                <span>Vendedor IA</span>
-                                <span class="status-online">● Online</span>
-                            </div>
-                            <div class="chat-messages">
-                                <div class="message message-bot">Olá! Vi que você se interessou pelo produto X. Temos 5
-                                    unidades em estoque! 🎉</div>
-                                <div class="message message-user">Qual o preço?</div>
-                                <div class="message message-bot">R$ 299,90 à vista ou 3x de R$ 99,97. Posso reservar
-                                    para você?</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="mockup-dashboard">
-                        <div class="dashboard-header">📊 Dashboard Estratégico</div>
-                        <div class="dashboard-stats">
-                            <div class="stat">
-                                <span class="stat-value">+127%</span>
-                                <span class="stat-label">Vendas</span>
-                            </div>
-                            <div class="stat">
-                                <span class="stat-value">3.2s</span>
-                                <span class="stat-label">Resposta</span>
-                            </div>
-                            <div class="stat">
-                                <span class="stat-value">24/7</span>
-                                <span class="stat-label">Disponível</span>
-                            </div>
-                        </div>
-                        <div class="dashboard-chart">
-                            <div class="chart-bar" style="height: 40%"></div>
-                            <div class="chart-bar" style="height: 60%"></div>
-                            <div class="chart-bar" style="height: 45%"></div>
-                            <div class="chart-bar" style="height: 80%"></div>
-                            <div class="chart-bar" style="height: 65%"></div>
-                            <div class="chart-bar" style="height: 90%"></div>
-                            <div class="chart-bar" style="height: 75%"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="./" aria-label="DMRA Consultoria, início">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0F5C5E"/><path fill="#F7F5F0" fill-rule="evenodd" d="M9 8h6a8 8 0 0 1 0 16H9V8zm4 4v8h2a4 4 0 0 0 0-8h-2z"/></svg>
+      <span class="brand__name">DMRA <span>Consultoria</span></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#como-trabalhamos">Como trabalhamos</a>
+      <a class="nav__cta" href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- Abertura -->
+  <section class="hero" aria-labelledby="titulo">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow">Consultoria em marketing digital e tecnologia</p>
+        <h1 id="titulo"><span>DMRA</span> <span class="h1-soft">Consultoria</span></h1>
+        <p class="lead">Gerimos as redes sociais e os anúncios de pequenas e médias empresas, criamos sites e automações com IA e implantamos o ERP GestãoClick. As contas continuam da marca: ela mesma nos dá acesso, pelo login oficial de cada plataforma.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="mailto:contato@dmraconsultoria.com.br">
+            Fale com a gente
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#servicos">Ver serviços</a>
         </div>
-    </section>
+      </div>
 
-    <!-- SEÇÃO 2: TRUST BATTERY -->
-    <section class="trust-battery">
-        <div class="container">
-            <p class="trust-text">Tecnologia que se integra ao seu ecossistema:</p>
-            <div class="trust-logos">
-                <div class="trust-logo">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="32" height="32">
-                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-                    </svg>
-                    <span>GestãoClick</span>
-                </div>
-                <div class="trust-logo">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="32" height="32">
-                        <path
-                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
-                    </svg>
-                    <span>WhatsApp</span>
-                </div>
-                <div class="trust-logo">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="32" height="32">
-                        <path
-                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0z" />
-                    </svg>
-                    <span>Instagram</span>
-                </div>
-                <div class="trust-logo">
-                    <svg viewBox="0 0 24 24" fill="currentColor" width="32" height="32">
-                        <path
-                            d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
-                    </svg>
-                    <span>Meta</span>
-                </div>
-            </div>
+      <aside class="summary" aria-label="A DMRA em resumo">
+        <p class="summary__title">Em resumo</p>
+        <dl>
+          <div><dt>Para quem</dt><dd>Pequenas e médias empresas</dd></div>
+          <div><dt>O que fazemos</dt><dd>Redes sociais, anúncios, sites, automações com IA e GestãoClick</dd></div>
+          <div><dt>Plataformas</dt><dd>Instagram, Facebook, TikTok, Meta Ads e TikTok Ads</dd></div>
+          <div><dt>Acesso às contas</dt><dd>Autorizado pela marca, por login oficial (OAuth)</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section class="section" id="servicos" aria-labelledby="titulo-servicos">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow">Serviços</p>
+        <h2 id="titulo-servicos">Marketing e tecnologia no mesmo lugar</h2>
+        <p class="section__lead">Cuidamos da presença digital da empresa e da tecnologia que sustenta as vendas, do primeiro post ao sistema de gestão.</p>
+      </header>
+
+      <ul class="services">
+        <li class="service">
+          <span class="service__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a7.5 7.5 0 0 1-10.9 6.7L4 19.5l1.3-4.6A7.5 7.5 0 1 1 20 11.5z"/><path d="M9 10.5h6M9 13.5h4"/></svg>
+          </span>
+          <h3>Gestão de redes sociais</h3>
+          <p>Planejamento de conteúdo, publicação, resposta a comentários e acompanhamento das métricas dos perfis da marca.</p>
+          <ul class="tags" aria-label="Plataformas">
+            <li>Instagram</li><li>Facebook</li><li>TikTok</li>
+          </ul>
+        </li>
+
+        <li class="service">
+          <span class="service__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".9" fill="currentColor"/></svg>
+          </span>
+          <h3>Gestão de anúncios</h3>
+          <p>Criação, acompanhamento e ajuste de campanhas na conta de anúncios da própria marca, com relatórios de desempenho.</p>
+          <ul class="tags" aria-label="Plataformas">
+            <li>Meta Ads</li><li>TikTok Ads</li>
+          </ul>
+        </li>
+
+        <li class="service">
+          <span class="service__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 8.5h18"/><path d="m8 12.5 2.5 2.25L8 17M13 17h3.5"/></svg>
+          </span>
+          <h3>Sites e automações com IA</h3>
+          <p>Sites institucionais e páginas de captação, e automações de atendimento e de rotina com inteligência artificial.</p>
+          <ul class="tags" aria-label="Frentes">
+            <li>Sites</li><li>Atendimento</li><li>Automações</li>
+          </ul>
+        </li>
+
+        <li class="service">
+          <span class="service__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 3.5 8 12 12.5 20.5 8z"/><path d="m3.5 12 8.5 4.5 8.5-4.5"/><path d="m3.5 16 8.5 4.5 8.5-4.5"/></svg>
+          </span>
+          <h3>Consultoria GestãoClick</h3>
+          <p>Implantação e consultoria do ERP GestãoClick: configuração, painéis de gestão, integração com a loja virtual, atendimento com IA ligado ao estoque e treinamento da equipe.</p>
+          <ul class="tags" aria-label="Frentes">
+            <li>ERP</li><li>Painéis</li><li>E-commerce</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Como trabalhamos -->
+  <section class="section section--night" id="como-trabalhamos" aria-labelledby="titulo-como">
+    <div class="wrap">
+      <header class="section__head">
+        <p class="eyebrow">Como trabalhamos</p>
+        <h2 id="titulo-como">A conta é da marca. O acesso também.</h2>
+        <p class="section__lead">Atendemos marcas que nos contratam para cuidar das redes e dos anúncios. Cada marca conecta as próprias contas pelo login oficial da plataforma e pode retirar o acesso quando quiser.</p>
+      </header>
+
+      <ol class="flow" aria-label="Como uma conta é conectada">
+        <li><span class="flow__n" aria-hidden="true">1</span>A marca entra no login oficial do TikTok ou da Meta</li>
+        <li><span class="flow__n" aria-hidden="true">2</span>Vê as permissões pedidas e autoriza a DMRA (OAuth)</li>
+        <li><span class="flow__n" aria-hidden="true">3</span>Pode revogar o acesso a qualquer momento, no próprio app</li>
+      </ol>
+
+      <ul class="principles">
+        <li class="principle">
+          <span class="principle__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15.5" r="4"/><path d="m11 12.5 8.5-8.5M16 7l2.5 2.5M13.5 9.5 15.5 11.5"/></svg></span>
+          <h3>Acesso por login oficial</h3>
+          <p>As contas de redes sociais e de anúncios são conectadas por OAuth, com autorização do dono de cada conta.</p>
+        </li>
+        <li class="principle">
+          <span class="principle__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/><path d="M12 14.5v2"/></svg></span>
+          <h3>Nunca pedimos senha</h3>
+          <p>Não pedimos, não recebemos e não guardamos a senha de nenhuma conta da marca.</p>
+        </li>
+        <li class="principle">
+          <span class="principle__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="2.5"/><path d="M8.5 16.5v-3M12 16.5v-6M15.5 16.5V8"/></svg></span>
+          <h3>Relatórios de desempenho</h3>
+          <p>A marca acompanha os resultados das redes e dos anúncios em relatórios periódicos.</p>
+        </li>
+        <li class="principle">
+          <span class="principle__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 19.5 6v5.5c0 4.4-3.1 8-7.5 9.5-4.4-1.5-7.5-5.1-7.5-9.5V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg></span>
+          <h3>Sem revenda de dados</h3>
+          <p>Os dados das contas servem só para prestar o serviço à própria marca. Não vendemos nem repassamos a terceiros.</p>
+        </li>
+      </ul>
+
+      <p class="night-link">
+        <a href="privacidade/">Leia a Política de Privacidade
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section class="section" id="contato" aria-labelledby="titulo-contato">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <p class="eyebrow">Contato</p>
+          <h2 id="titulo-contato">Vamos conversar sobre a sua empresa</h2>
+          <p>Escreva contando o que você precisa: redes sociais, anúncios, site, automações ou GestãoClick.</p>
         </div>
-    </section>
+        <a class="contact__mail" href="mailto:contato@dmraconsultoria.com.br"><small>E-mail</small>contato@<wbr>dmraconsultoria.com.br</a>
+      </div>
+    </div>
+  </section>
 
-    <!-- SEÇÃO 3: AGITAÇÃO DO PROBLEMA -->
-    <section id="problema" class="problem-section">
-        <div class="container">
-            <h2 class="section-title">
-                Você tem um ERP.<br>
-                <span class="gradient-text">Mas ainda trabalha como se não tivesse.</span>
-            </h2>
-            <div class="problem-grid">
-                <div class="problem-card">
-                    <div class="problem-icon">❌</div>
-                    <p>Leads mandando mensagem às <strong>23h</strong> e só recebendo resposta às 9h do dia seguinte...
-                        quando já compraram do <strong>concorrente</strong>.</p>
-                </div>
-                <div class="problem-card">
-                    <div class="problem-icon">❌</div>
-                    <p>Estoque "disponível" no site, mas quando o cliente pede, o produto <strong>já acabou</strong>.
-                    </p>
-                </div>
-                <div class="problem-card">
-                    <div class="problem-icon">❌</div>
-                    <p>Relatórios confusos que ninguém abre — decisões tomadas no <strong>"achismo"</strong>.</p>
-                </div>
-                <div class="problem-card">
-                    <div class="problem-icon">❌</div>
-                    <p>Planilhas paralelas para controlar o que o <strong>sistema já deveria mostrar</strong>.</p>
-                </div>
-            </div>
-            <p class="problem-cta">Isso termina agora.</p>
-        </div>
-    </section>
+</main>
 
-    <!-- SEÇÃO 4: FEATURE GRID (A Solução) -->
-    <section id="solucao" class="solution-section">
-        <div class="container">
-            <h2 class="section-title">
-                Três Pilares Para Sair do Operacional<br>
-                <span class="gradient-text">e Entrar no Estratégico</span>
-            </h2>
-            <div class="feature-grid">
-                <!-- Card 1: Vendedor IA -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48"
-                            height="48">
-                            <path d="M12 2a4 4 0 014 4v2a4 4 0 01-8 0V6a4 4 0 014-4z" />
-                            <path d="M6 10v1a6 6 0 0012 0v-1" />
-                            <path d="M12 17v4M8 21h8" />
-                            <circle cx="9" cy="6" r="1" />
-                            <circle cx="15" cy="6" r="1" />
-                        </svg>
-                    </div>
-                    <h3 class="feature-title">Vendedor IA Omnichannel</h3>
-                    <p class="feature-description">
-                        Um atendente que <strong>nunca dorme</strong>, nunca erra o preço e conhece todo seu estoque.
-                        Integrado em tempo real com o GestãoClick, ele vende pelo WhatsApp e Instagram enquanto você
-                        descansa.
-                    </p>
-                    <div class="feature-highlight">
-                        <span>⚡ Atendimento instantâneo. Vendas automáticas.</span>
-                    </div>
-                </div>
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <p class="footer__id">DMRA Consultoria · CNPJ 50.842.854/0001-93</p>
+    <nav class="footer__nav" aria-label="Rodapé">
+      <a href="privacidade/">Privacidade</a>
+      <a href="termos/">Termos</a>
+      <a href="mailto:contato@dmraconsultoria.com.br">contato@dmraconsultoria.com.br</a>
+    </nav>
+    <p>© <span data-ano>2026</span> DMRA Consultoria</p>
+  </div>
+</footer>
 
-                <!-- Card 2: Dashboard Estratégico -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48"
-                            height="48">
-                            <rect x="3" y="3" width="18" height="18" rx="2" />
-                            <path d="M3 9h18" />
-                            <path d="M9 21V9" />
-                            <path d="M13 13h4" />
-                            <path d="M13 17h4" />
-                        </svg>
-                    </div>
-                    <h3 class="feature-title">Dashboard de Comando</h3>
-                    <p class="feature-description">
-                        Chega de abrir 10 relatórios para entender seu negócio. Painéis visuais customizados que
-                        transformam
-                        dados brutos em <strong>decisões claras</strong> — em segundos.
-                    </p>
-                    <div class="feature-highlight">
-                        <span>📊 Clareza total. Zero planilhas.</span>
-                    </div>
-                </div>
-
-                <!-- Card 3: Site Integrado -->
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="48"
-                            height="48">
-                            <circle cx="9" cy="21" r="1" />
-                            <circle cx="20" cy="21" r="1" />
-                            <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6" />
-                        </svg>
-                    </div>
-                    <h3 class="feature-title">E-commerce Sincronizado</h3>
-                    <p class="feature-description">
-                        Seu catálogo online reflete seu <strong>estoque real</strong>. Atualizou no GestãoClick?
-                        Atualizou no site. Sem trabalho manual, sem estoque furado, sem cliente frustrado.
-                    </p>
-                    <div class="feature-highlight">
-                        <span>🛒 Estoque certo. Vendas 24/7.</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SEÇÃO 5: COMO FUNCIONA -->
-    <section id="como-funciona" class="process-section">
-        <div class="container">
-            <h2 class="section-title">
-                Implementação Simples.<br>
-                <span class="gradient-text">Resultado Rápido.</span>
-            </h2>
-            <p class="section-subtitle">
-                Nós cuidamos da parte técnica pesada. Você só aprova e colhe os resultados.
-            </p>
-            <div class="process-steps">
-                <div class="process-step">
-                    <div class="step-number">1</div>
-                    <div class="step-content">
-                        <h3>Análise Personalizada</h3>
-                        <p>Mapeamos seu GestãoClick, seu fluxo de vendas e suas maiores perdas de oportunidade.</p>
-                    </div>
-                </div>
-                <div class="process-connector"></div>
-                <div class="process-step">
-                    <div class="step-number">2</div>
-                    <div class="step-content">
-                        <h3>Implementação Sob Medida</h3>
-                        <p>Configuramos IA, dashboards e integrações adaptados à sua operação.</p>
-                    </div>
-                </div>
-                <div class="process-connector"></div>
-                <div class="process-step">
-                    <div class="step-number">3</div>
-                    <div class="step-content">
-                        <h3>Treinamento + Suporte</h3>
-                        <p>Sua equipe aprende a usar. Você não fica sozinho.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SEÇÃO 6: CTA FINAL -->
-    <section id="cta-final" class="cta-section">
-        <div class="cta-glow"></div>
-        <div class="container">
-            <h2 class="section-title">
-                Cada Dia Sem Automação é<br>
-                <span class="gradient-text">Dinheiro na Mesa do Seu Concorrente.</span>
-            </h2>
-            <p class="cta-text">
-                Enquanto você responde manualmente, seu concorrente está fechando vendas às 3h da manhã com IA.
-                A consultoria é <strong>limitada</strong> — trabalhamos com poucos clientes por vez para garantir
-                resultados.
-            </p>
-            <a href="https://wa.me/5514997767200?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20avalia%C3%A7%C3%A3o%20gratuita."
-                class="btn btn-primary btn-glow btn-large" id="cta-button" target="_blank"
-                onclick="return gtag_report_conversion('https://wa.me/5514997767200?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20avalia%C3%A7%C3%A3o%20gratuita.');">
-                Falar com um Consultor
-                <svg class="btn-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2">
-                    <path d="M5 12h14M12 5l7 7-7 7" />
-                </svg>
-            </a>
-            <p class="cta-microcopy">Sem compromisso. Descubra quanto você está deixando de faturar.</p>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Consultoria GestãoClick. Todos os direitos reservados.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+<script>document.querySelectorAll("[data-ano]").forEach(function (el) { el.textContent = new Date().getFullYear(); });</script>
 </body>
-
 </html>
